@@ -8,3 +8,9 @@ if(menu){Object.keys(data).forEach(k=>{const b=document.createElement("button");
 show("Starters");}
 const form=document.querySelector("form");
 if(form)form.onsubmit=e=>{e.preventDefault();document.getElementById("msg").textContent="Thanks! This is a demo, so no booking has been sent."};
+
+const mb=document.getElementById("mb"),drop=document.getElementById("drop");
+function toggle(open){drop.classList.toggle("open",open);mb.setAttribute("aria-expanded",open);mb.textContent=open?"✕ Close":"☰ Menu"}
+mb.onclick=()=>toggle(!drop.classList.contains("open"));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")toggle(false)});
+document.addEventListener("click",e=>{if(!e.target.closest("nav"))toggle(false)});
