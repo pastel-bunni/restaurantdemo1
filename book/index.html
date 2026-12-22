@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Book | The Plaice Holder</title>
+<meta name="claude:search" content="A website for a fictional seafood restaurant called The Plaice Holder. Visitors browse a tabbed menu, check opening hours and try a demo table booking form. Deep sea-green and mustard design.">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav><button type="button" id="mb" aria-expanded="false" aria-controls="drop">☰ Menu</button><div id="drop"><a href="../">Home</a><a href="../menu/">Menu</a><a href="../gallery/">Gallery</a><a href="../book/" aria-current="page">Book</a></div></nav>
+<header><div class="wrap slim"><h1>Book</h1></div></header>
+<main>
+<section class="wrap" id="book">
+<h2>Book a table</h2>
+<form>
+<label>Name<input required></label>
+<label>Date<input type="date" required></label>
+<label>Time<select><option>17:30</option><option>18:30</option><option>19:30</option><option>20:30</option></select></label>
+<label>Guests<input type="number" min="1" max="8" value="2" required></label>
+<button>Request booking</button>
+</form>
+<p id="msg" role="status"></p>
+</section>
+<section class="wrap">
+<h2>Private dining and gift cards</h2>
+<p>The upstairs loft seats up to 16, with set menus from £40 a head. Gift cards start at £25. Email pastel.bunni94@gmail.com.</p>
+</section>
+<section class="wrap">
+<h2>Good to know</h2>
+<details><summary>Can you cater for allergies?</summary><p>Tell us when you book and ask your server before ordering.</p></details>
+<details><summary>Are dogs welcome?</summary><p>Yes, on the terrace.</p></details>
+<details><summary>Is there parking?</summary><p>The Quay car park is two minutes away.</p></details>
+</section>
+</main>
+<footer id="visit"><div class="wrap">
+<h2>Find us</h2>
+<p>123 Placeholder Street, Placeholder Town, PL4 1CE<br>01234 567890<br>pastel.bunni94@gmail.com</p>
+<p>Placeholder days: closed<br>Other placeholder days: 00:00 to 00:00</p>
+<p style="text-align:center;margin:48px 0 0;opacity:.85">© 2026 The Plaice Holder ~ portfolio entry 4 me :3</p>
+</div></footer>
+<script src="../script.js"></script>
+</body>
+</html>
