@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Plaice Holder, a seafood kitchen</title>
+<meta name="claude:search" content="A one-page website for a fictional seafood restaurant called The Plaice Holder. Visitors browse a tabbed menu, check opening hours and try a demo table booking form. Deep sea-green and mustard design.">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="#story">Our story</a><a href="#food">Menu</a><a href="#gallery">Gallery</a><a href="#book">Book</a><a href="#visit">Visit</a></nav>
+<header><div class="wrap">
+<h1>The Plaice Holder</h1>
+<p>Seafood cooked over fire, a short walk from the water. The menu changes with what the boats bring in.</p>
+<a class="btn" href="#book">Book a table</a>
+</div></header>
+<main>
+<section class="wrap" id="story">
+<h2>Our story</h2>
+<p>The Plaice Holder began in 2018 as a single grill on the harbour wall. Today we seat forty in an old net loft, and we still buy from the same three boats.</p>
+<p>Head chef Robin Vale cooks over oak and applewood, with vegetables from a farm just up the road.</p>
+</section>
+<section class="wrap" id="food">
+<h2>Menu</h2>
+<div class="tabs"></div>
+<ul id="menu"></ul>
+</section>
+<section class="wrap" id="gallery">
+<h2>Gallery</h2>
+<div class="grid"><div class="ph">Photo: the dining room</div><div class="ph">Photo: the wood grill</div><div class="ph">Photo: today’s catch</div><div class="ph">Photo: harbour terrace</div></div>
+</section>
+<section class="wrap">
+<h2>What guests say</h2>
+<div class="grid"><blockquote>“The bream was the best thing we ate all summer.”<br>Sample guest</blockquote><blockquote>“Warm room, kind staff, and go for the tart.”<br>Sample guest</blockquote></div>
+</section>
+<section class="wrap">
+<h2>Private dining and gift cards</h2>
+<p>The upstairs loft seats up to 16, with set menus from £40 a head. Gift cards start at £25. Email pastel.bunni94@gmail.com.</p>
+</section>
+<section class="wrap" id="book">
+<h2>Book a table</h2>
+<form>
+<label>Name<input required></label>
+<label>Date<input type="date" required></label>
+<label>Time<select><option>17:30</option><option>18:30</option><option>19:30</option><option>20:30</option></select></label>
+<label>Guests<input type="number" min="1" max="8" value="2" required></label>
+<button>Request booking</button>
+</form>
+<p id="msg" role="status"></p>
+</section>
+<section class="wrap">
+<h2>Good to know</h2>
+<details><summary>Can you cater for allergies?</summary><p>Tell us when you book and ask your server before ordering.</p></details>
+<details><summary>Are dogs welcome?</summary><p>Yes, on the terrace.</p></details>
+<details><summary>Is there parking?</summary><p>The Quay car park is two minutes away.</p></details>
+</section>
+</main>
+<footer id="visit"><div class="wrap">
+<h2>Find us</h2>
+<p>123 Placeholder Street, Placeholder Town, PL4 1CE<br>01234 567890<br>pastel.bunni94@gmail.com</p>
+<p>Placeholder days: closed<br>Other placeholder days: 00:00 to 00:00</p>
+<p style="text-align:center;margin:48px 0 0;opacity:.85">© 2026 The Plaice Holder ~ portfolio entry 4 me :3</p>
+</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
