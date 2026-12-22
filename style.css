@@ -29,3 +29,17 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 blockquote{margin:0;border-left:4px solid var(--mustard);padding-left:14px}
 summary{cursor:pointer;font-weight:700;padding:12px 0}
 :focus-visible{outline:3px solid var(--mustard);outline-offset:2px}
+.slim{padding-top:32px;padding-bottom:24px}
+.slim h1{font-size:3rem;margin:0}
+nav a{border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+nav a:hover,nav a[aria-current]{color:var(--mustard);border-color:var(--mustard)}
+.card{margin:0;overflow:hidden;border-radius:12px;background:var(--sea);color:var(--foam);transition:transform .25s,box-shadow .25s}
+.card img,.card svg{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .35s}
+.card figcaption{padding:10px 14px}
+.card:hover{transform:translateY(-6px);box-shadow:0 12px 24px #0004}
+.card:hover img,.card:hover svg{transform:scale(1.08)}
+a.btn,button{transition:transform .2s,filter .2s}
+a.btn:hover,button:hover{transform:translateY(-2px);filter:brightness(1.08)}
+li{transition:padding .2s}
+li:hover{padding-left:10px;padding-right:10px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
