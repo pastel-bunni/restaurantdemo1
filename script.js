@@ -4,6 +4,7 @@ Puddings:[["Burnt honey tart","Clotted cream",8],["Chocolate pot","Sea salt shor
 Drinks:[["House white","175ml glass",7],["Harbour pale ale","Pint",6],["Apple and mint cooler","Alcohol free",4]]};
 const tabs=document.querySelector(".tabs"),menu=document.getElementById("menu");
 function show(k){menu.innerHTML=data[k].map(([n,d,p])=>`<li><span><b>${n}</b>${d}</span><span>£${p}</span></li>`).join("");[...tabs.children].forEach(b=>b.setAttribute("aria-pressed",b.textContent===k))}
-Object.keys(data).forEach(k=>{const b=document.createElement("button");b.textContent=k;b.onclick=()=>show(k);tabs.append(b)});
-show("Starters");
-document.querySelector("form").onsubmit=e=>{e.preventDefault();document.getElementById("msg").textContent="Thanks! This is a demo, so no booking has been sent."};
+if(menu){Object.keys(data).forEach(k=>{const b=document.createElement("button");b.textContent=k;b.onclick=()=>show(k);tabs.append(b)});
+show("Starters");}
+const form=document.querySelector("form");
+if(form)form.onsubmit=e=>{e.preventDefault();document.getElementById("msg").textContent="Thanks! This is a demo, so no booking has been sent."};
