@@ -43,3 +43,7 @@ a.btn:hover,button:hover{transform:translateY(-2px);filter:brightness(1.08)}
 li{transition:padding .2s}
 li:hover{padding-left:10px;padding-right:10px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.card .ph{border:2px dashed var(--mustard);border-radius:12px 12px 0 0}
+#mb{position:relative;z-index:1;color:#e8efec;background:none}
+#drop{position:fixed;top:0;left:0;right:0;display:flex;flex-wrap:wrap;justify-content:center;gap:16px 40px;padding:calc(env(safe-area-inset-top,0px) + 96px) 20px 48px;background:rgba(8,30,29,.85);font-size:1.3rem;transform:translateY(-100%);visibility:hidden;transition:transform .35s,visibility .35s}
+#drop.open{transform:none;visibility:visible}
